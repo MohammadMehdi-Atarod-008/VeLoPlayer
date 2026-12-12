@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/VeLoPlayer;component/Themes/Controls.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+    <SolidColorBrush x:Key="WindowBackground" Color="#FFF2F4F5" />
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFFFF" />
+    <SolidColorBrush x:Key="ElevatedSurfaceBrush" Color="#FFE9EEF0" />
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#FF20282B" />
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#FF637075" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#FF177E72" />
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#FF219889" />
+    <SolidColorBrush x:Key="HairlineBrush" Color="#FFD6DEDF" />
+    <SolidColorBrush x:Key="SelectedItemBrush" Color="#FFDCEFEA" />
+    <SolidColorBrush x:Key="DangerBrush" Color="#FFC7444E" />
+</ResourceDictionary>
